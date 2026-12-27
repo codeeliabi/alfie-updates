@@ -1,0 +1,7 @@
+{
+    "version":  "0.2.0",
+    "code":  2000,
+    "notes":  "### Novidades\n- Celular grava sem o PC: conversas, fatos da memória e ajustes feitos longe do PC\n  vão para uma fila e chegam ao PC quando ele aparece, sem duplicar; se o mesmo fato\n  mudou nos dois lugares, o Alfie avisa em vez de apagar um deles.\n- Microfone do celular sem o PC, com o reconhecimento de fala do próprio Android\n  (no aparelho primeiro; o do sistema só com a sua permissão). Segure para falar ou\n  toque e fale: ele envia sozinho quando você para.\n- Celular sozinho, pareado ou longe do PC funcionando como um modo só, com\n  pareamento mais robusto, avisos sem duplicar e o cérebro do celular mais confiável.\n- Atualização do celular pelo próprio app, conferindo a assinatura e o conteúdo do APK.\n\n### Segurança\n- O celular só carrega as páginas do próprio app e abre links só para uma lista fixa\n  de destinos; política de conteúdo mais fechada.\n- A ponte do Android valida tudo o que recebe: só assina a fila deste aparelho e só\n  abre arquivos da pasta Downloads.\n- Publicação com portão de privacidade: nenhum dado pessoal, chave ou arquivo de\n  desenvolvimento vai nos instaladores.\n\n### Correções\n- O botão do microfone não fica mais travado nem quebrado ao soltar antes da hora.\n- O instalador do PC não leva mais a prévia do celular (só de desenvolvimento).",
+    "url":  "https://github.com/codeeliabi/alfie-updates/releases/download/v0.2.0/Alfie_0.2.0_android.apk",
+    "sha256":  "d7d3ebb58e5efa6867179999687b71fc27a9de176c51ca04cefd11086c642f06"
+}
